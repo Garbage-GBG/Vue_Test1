@@ -10,7 +10,12 @@ const router = createRouter({
         {
             path: '/home',
             component: () => import('../Hello.vue'),
-            meta: { requiresAuth: true }
+            meta: { requiresAuth: true },
+            children: [
+                { path: '', redirect: '/home/page1' },
+                { path: 'page1', component: () => import('../pages/page1.vue') },
+                { path: 'page2', component: () => import('../pages/page2.vue') }
+            ]
         }
     ]
 })

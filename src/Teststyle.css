@@ -20,3 +20,37 @@
 .required {
     color: red;
 }
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.topbar {
+    text-align: center;
+    background-color: blue;
+}
+
+.sidebar {
+    text-align: center;
+    width: 200px;
+    flex-shrink: 0;
+    background-color: red;
+}
+
+.menu {
+    width: 100%;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    overflow: auto;
+}
